@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://swcb8q32cvqi"]
+
+[ext_resource type="PackedScene" uid="uid://c1sx7bic4uhdj" path="res://player.tscn" id="1_3cish"]
+[ext_resource type="PackedScene" uid="uid://dq3r015sr1uql" path="res://pine_tree.tscn" id="2_y3pti"]
+
+[node name="Game" type="Node2D" unique_id=18242583]
+y_sort_enabled = true
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1829579113]
+offset_right = 1923.0
+offset_bottom = 1082.0
+
+[node name="Player" parent="." unique_id=1177592169 instance=ExtResource("1_3cish")]
+position = Vector2(916, 524)
+
+[node name="PineTree" parent="." unique_id=1075683270 instance=ExtResource("2_y3pti")]
+position = Vector2(575, 824)
+
+[node name="PineTree2" parent="." unique_id=1725446809 instance=ExtResource("2_y3pti")]
+position = Vector2(245, 314)
+
+[node name="PineTree3" parent="." unique_id=1672102712 instance=ExtResource("2_y3pti")]
+position = Vector2(1372, 266)
+
+[node name="PineTree4" parent="." unique_id=2108842517 instance=ExtResource("2_y3pti")]
+position = Vector2(1337, 340)
+
+[node name="PineTree5" parent="." unique_id=297246248 instance=ExtResource("2_y3pti")]
+position = Vector2(1439, 335)
+
+[node name="PineTree6" parent="." unique_id=329065384 instance=ExtResource("2_y3pti")]
+position = Vector2(1272, 944)
+
+[node name="PineTree7" parent="." unique_id=1454902136 instance=ExtResource("2_y3pti")]
+position = Vector2(1619, 505)
+
+[node name="PineTree8" parent="." unique_id=1118517056 instance=ExtResource("2_y3pti")]
+position = Vector2(615, 145)
