@@ -13,3 +13,5 @@ script = ExtResource("1_onrkg")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1708081338]
 shape = SubResource("CircleShape2D_htemk")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=826606856]
